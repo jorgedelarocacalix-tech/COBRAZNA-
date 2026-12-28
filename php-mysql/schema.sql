@@ -10,13 +10,8 @@ CREATE TABLE IF NOT EXISTS usuarios (
   carteras JSON NOT NULL -- array de strings, p.ej. ["ROCA_COMERCIAL","MOTORS"]. Vacio [] = todas (admin/gerente).
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-INSERT INTO usuarios (pin, nombre, rol, carteras) VALUES
-  ('12345', 'Administrador', 'admin', JSON_ARRAY()),
-  ('2660',  'Administrador', 'admin', JSON_ARRAY()),
-  ('7777',  'Jorge',          'gerente', JSON_ARRAY()),
-  ('1111',  'Equipo Roca',    'cobrador', JSON_ARRAY('ROCA_COMERCIAL','MOTORS','LIBERTAD','BARRIO')),
-  ('2222',  'Equipo Su Mueble','cobrador', JSON_ARRAY('MUEBLE','MOTO','DANLI'))
-ON DUPLICATE KEY UPDATE nombre = VALUES(nombre);
+-- Usuarios: crearlos a mano en la instalacion. NUNCA escribir un PIN en este archivo (repo publico).
+-- INSERT INTO usuarios (pin, nombre, rol, carteras) VALUES ('<pin>', '<nombre>', 'admin', JSON_ARRAY());
 
 -- ══ CARTERAS ══
 -- clientes/load_history se guardan igual que en Supabase: arreglos JSON completos,

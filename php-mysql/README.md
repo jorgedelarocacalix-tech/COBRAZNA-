@@ -99,9 +99,7 @@ php-mysql/
    base, el usuario y la contraseña.
 2. **Importar el esquema**: en cPanel → *phpMyAdmin*, selecciona la base de
    datos y ejecuta el contenido de `schema.sql` (pestaña "SQL"). Esto crea
-   las tablas y los 4 usuarios de fábrica (mismos PINs que hoy: `12345`
-   Administrador, `7777` Jorge/gerente, `1111` Equipo Roca, `2222` Equipo
-   Su Mueble).
+   las tablas. Los usuarios se crean a mano (ver la nota en `schema.sql`).
 3. **Subir los archivos**: sube toda esta carpeta (`php-mysql/`) al
    directorio público de tu dominio o subdominio (ej.
    `public_html/cobranza/`).

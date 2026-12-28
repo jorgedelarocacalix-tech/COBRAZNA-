@@ -12,16 +12,13 @@ Deploy secundario GH Pages: commit + push a `main`; GitHub Pages sirve la raíz 
 
 ---
 
-## Usuarios / PINs
+## Usuarios / acceso
 
-| PIN   | Nombre        | Rol      | Carteras                                      |
-|-------|---------------|----------|-----------------------------------------------|
-| 7777  | Jorge         | gerente  | Todas (vista global)                          |
-| 12345 | Administrador | admin    | Todas + subir PDFs                            |
-| 1111  | Equipo Roca   | cobrador | ROCA_COMERCIAL, MOTORS, LIBERTAD, BARRIO      |
-| 2222  | Equipo Su Mueble | cobrador | MUEBLE, MOTO, DANLI                       |
-
-El PIN 7777 (gerente) al entrar abre automáticamente el chat IA en modo "Todas las carteras".
+Sin PIN fijos en el codigo (se quitaron el 2026-12-28 por seguridad: la pagina es publica).
+Todos entran con su PIN de RRHH (RPC `rrhh_login_por_pin`) o desde la Suite.
+- Dueño: codigo RRHH `ADMIN` (Jorge Calix) → rol `admin`.
+- `v_jor` es Jorge, VENDEDOR de Su Moto Danli. No darle permisos de dueño.
+- NUNCA escribir un PIN en este repo.
 
 ---
 
@@ -61,7 +58,7 @@ El PIN 7777 (gerente) al entrar abre automáticamente el chat IA en modo "Todas 
 
 ## Funcionalidades implementadas
 
-### Pantalla Inicio (gerente PIN 7777)
+### Pantalla Inicio (gerente rol admin/gerente)
 - KPIs globales: pagaron este mes, meta global %, vencidos hoy, mora 120d+, Prometido
 - Tabla "Sistema vs Asesores" con columnas: Cartera, Pendientes, Sistema, **Proyectado** (de cierre_proyeccion), Asesores, Diferencia, Editados
 
